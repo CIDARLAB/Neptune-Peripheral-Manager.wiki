@@ -1,5 +1,3 @@
-# Home
-
 # Contents
 1. Installation
 2. Dependencies
